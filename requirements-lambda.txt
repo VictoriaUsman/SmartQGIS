@@ -1,0 +1,5 @@
+# Lambda deployment dependencies
+# Bundle these with the Lambda zip package alongside lambda_enrichment.py
+# boto3 is pre-installed in the Lambda runtime — do not include it here
+
+psycopg2-binary>=2.9.9

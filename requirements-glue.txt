@@ -1,0 +1,14 @@
+# Glue Python Shell job dependencies
+# DO NOT pip install this file locally — Glue installs these in its own runtime.
+#
+# How to use:
+#   AWS Console → Glue → Jobs → osm-philippines-amenity-ingest
+#   → Edit → Advanced properties → Additional Python modules
+#   Paste: pyosmium==3.7.0,psycopg2-binary==2.9.9,requests==2.31.0,shapely==2.0.4
+#
+# boto3 and awsglue are pre-installed in the Glue runtime — do not include them here
+
+pyosmium==3.7.0
+psycopg2-binary==2.9.9
+requests==2.31.0
+shapely==2.0.4
